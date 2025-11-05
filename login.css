@@ -1,0 +1,116 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background styling */
+body {
+    background: linear-gradient(to right, #4b6cb7, #182848);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120vh;
+    background-image: url("https://i.pinimg.com/736x/1a/55/b3/1a55b3185a78e5e59ddbe6efea595b26.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Center container */
+.container {
+    background-color: black;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Glassmorphic Login Box */
+.login-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.login-box h2 {
+    color: #f9e8e8;
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: rgba(245, 173, 173, 0.8);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Input Fields */
+.input-box {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-box label {
+    color: rgb(225, 215, 215);
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    background: rgba(211, 139, 139, 0.2);
+    color: #955353ab;
+    outline: none;
+    transition: 0.3s ease-in-out;
+}
+
+/* Hover effect on input */
+.input-box input:focus {
+    background: rgba(209, 151, 151, 0.4);
+    box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.5);
+}
+
+/* Login button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #caab7dcc;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #171616;
+    box-shadow: 0px 4px 12px rgba(222, 157, 60, 0.4);
+}
+
+/* Register link */
+.register-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: rgb(168, 93, 93);
+}
+
+.register-link a {
+    color: #dca553;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

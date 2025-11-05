@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stationery & Art Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-image: url("https://i.pinimg.com/736x/93/4e/a5/934ea556676a72d542346fdc53a8ebad.jpg");
+            color: black;
+            padding: 1rem 0;
+            text-align: center;
+            font-family: 'Nosifer';
+        }
+        nav a {
+            color: rgb(19, 18, 18);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .container {
+            width: 100%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        .product {
+            display: inline-block;
+            width: 30%;
+            margin: 1%;
+            padding: 15px;
+            background: rgba(220, 135, 60, 0.811);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            border-radius: 10px;
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .product h3 {
+            margin: 10px 0;
+            color: #333;
+        }
+        h2{
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-decoration: underline;
+        }
+        .product p {
+            color: #f3eeee;
+            font-size: 14px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+        .hero-image {
+        background-size: cover;
+        text-align: center;
+        padding: 100px 20px;
+        }
+        .cont4{
+            align-items: baseline;
+            text-align: center;
+        }
+        button {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Stationery studio</h1>
+    <nav>
+        <a href="home.html">home</a>
+        <a href="stationary.html">stationary</a>
+        <a href="art.html">art and craft</a>
+        <a href="exam.html">Exam supplies</a>
+        <a href="organizer.html">organizers</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" id="cart-icon" style="color: black; "><img src="cart.png" alt="" style="height: 30px; width:30px ;"><span id="cart-count">0</span></a>
+    </nav>
+</header>
+
+    <h2 id="art">Exam supplies</h2>
+    <div class="cont1" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/3a/76/fe/3a76fee006d40d0749ee4ac863cc0704.jpg" alt="Rulers" style="height: 50vh; width: 20vw;">
+            <h3>Rulers</h3>
+            <p>A ruler is essential for drawing lines.</p>
+            <p>price:239</p>
+            <button onclick="addToCart('Rulers', 239, 'https://i.pinimg.com/736x/3a/76/fe/3a76fee006d40d0749ee4ac863cc0704.jpg')">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/80/e8/86/80e886abeb9027c885e732e2f74fcc3f.jpg" alt="pencils" style="height: 50vh; width: 20vw;">
+            <h3>pencils</h3>
+            <p>Premium quality pencils for writing and sketching.</p>
+            <p>price:299</p>
+            <button onclick="addToCart('pencils', 299, 'https://i.pinimg.com/736x/80/e8/86/80e886abeb9027c885e732e2f74fcc3f.jpg')">Buy Now</button>        
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/7e/d0/38/7ed0384017de74c80613381dbaa1ec4d.jpg" alt="ball point pen" style="height: 50vh; width: 20vw;">
+            <h3>Ball point pen</h3>
+            <p>Variety of colored pens perfect for writing.</p>
+            <p>price:499</p>
+            <button onclick="addToCart('ball point pen', 499, 'https://i.pinimg.com/736x/7e/d0/38/7ed0384017de74c80613381dbaa1ec4d.jpg')">Buy Now</button> 
+        </div>
+    </div>
+    <div class="cont2" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/06/ee/81/06ee81de204ba9f9111ed68219700db0.jpg" alt="sharpener and erasers" style="height: 50vh; width: 20vw;">
+            <h3>Sharpener and erasers</h3>
+            <p> For sharpening pencils and eraseing .</p>
+            <p>price:349</p>
+            <button onclick="addToCart('sharpener and erasers', 349, 'https://i.pinimg.com/736x/06/ee/81/06ee81de204ba9f9111ed68219700db0.jpg')">Buy Now</button>  
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/65/4b/0e/654b0e674d14094586a4e58b716d2ad5.jpg" alt="Calculator" style="height: 50vh; width: 20vw;">
+            <h3>Calculator</h3>
+            <p>For solving arithmetic and calculation-based</p>
+            <p>price:3000</p>
+            <button onclick="addToCart('Calculator', 3000, 'https://i.pinimg.com/736x/65/4b/0e/654b0e674d14094586a4e58b716d2ad5.jpg')">Buy Now</button>      
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/32/30/8e/32308ea438b17512454a3f7f86e512d5.jpg" alt="highlighters" style="height: 50vh; width: 20vw;">
+            <h3>Highlighters</h3>
+            <p>Bright highlighters for your study needs.</p>
+            <p>price:840</p>
+            <button onclick="addToCart('highlighters', 840, 'https://i.pinimg.com/736x/32/30/8e/32308ea438b17512454a3f7f86e512d5.jpg')">Buy Now</button>    
+        </div>
+    </div>
+    <div class="hero-image" style="width: 100%;;">
+        <img src="exam.webp" alt="" style="width: 90vw;height: 120vh;">
+    </div>
+    <div class="cont3" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/ca/5c/eb/ca5ceb4a660b6128ac2494a758448d3a.jpg" alt="Clip boards" style="height: 50vh; width: 20vw;">
+            <h3>Clip boards</h3>
+            <p> For hloding your papers together.</p>
+            <p>price:699</p>
+            <button onclick="addToCart('clip boards', 699, 'https://i.pinimg.com/736x/ca/5c/eb/ca5ceb4a660b6128ac2494a758448d3a.jpg')">Buy Now</button>     
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/61/ab/50/61ab50df765831b1fc2db27b338ccf3e.jpg" alt="Geometry box" style="height: 50vh; width: 20vw;">
+            <h3>Geometry box</h3>
+            <p>To draw and measure geometric shapes, lines, and angles.</p>
+            <p>price:249</p>
+            <button onclick="addToCart('Geometry box', 249, 'https://i.pinimg.com/736x/61/ab/50/61ab50df765831b1fc2db27b338ccf3e.jpg')">Buy Now</button>        
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/b6/9f/43/b69f434b1703b2f15b157c0bce8cb763.jpg" alt="Pens pouch" style="height: 50vh; width: 20vw;">
+            <h3>Pens pouch</h3>
+            <p>To hold all your things in one place.</p>
+            <p>price:799</p>
+            <button onclick="addToCart('pens pouch', 799, 'https://i.pinimg.com/736x/b6/9f/43/b69f434b1703b2f15b157c0bce8cb763.jpg')">Buy Now</button>       
+        </div>
+    </div>
+    <div class="cont4" >
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/51i11E2UDWL._AC_UF350,350_QL80_.jpg" alt="papers" style="height: 50vh; width: 20vw;">
+            <h3>papers</h3>
+            <p>for writing and decoration purposes.</p>
+            <p>price:349</p>
+            <button onclick="addToCart('papers', 349, 'https://m.media-amazon.com/images/I/51i11E2UDWL._AC_UF350,350_QL80_.jpg')">Buy Now</button>    
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/87/66/81/876681617f8fabf11bb989d73e89a563.jpg" alt="Compass" style="height: 50vh; width: 20vw;">
+            <h3>Compass</h3>
+            <p>For solving arithmetic and calculation-based</p>
+            <p>price:700</p>
+            <button onclick="addToCart('compass', 700, 'https://i.pinimg.com/736x/87/66/81/876681617f8fabf11bb989d73e89a563.jpg')">Buy Now</button>       
+        </div>  
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<footer>
+    <p>&copy; 2025 Stationery & Art Store. All Rights Reserved.</p>
+</footer>
+</body>
+</html>

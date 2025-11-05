@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stationery Studio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Nosifer&display=swap" rel="stylesheet">
+
+  <!-- Basic styles (kept in-file for convenience) -->
+  <style>
+    :root{
+      --bg: #f4f4f4;
+      --card: #fff;
+      --accent: #e91e63;
+      --muted: #6b6b6b;
+      --max-width: 1100px;
+      --radius: 12px;
+      --shadow: 0 6px 18px rgba(0,0,0,0.06);
+    }
+
+    /* Reset & base */
+    *{box-sizing: border-box;}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family: 'Poppins', sans-serif;
+      background:var(--bg);
+      color: #222;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    .site{max-width:var(--max-width);margin:0 auto;padding:0 16px;}
+
+    /* Header / Nav */
+    header{
+      background-image: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4)), url('https://i.pinimg.com/736x/61/93/ac/6193ac22ae0646b93b0a5672a61a8e2c.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #111;
+      padding: 22px 0;
+      border-bottom-left-radius: 0 0;
+    }
+
+    .brand-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand h1{margin:0;font-family: 'Nosifer', cursive;letter-spacing:1px;font-size:1.6rem}
+    .brand p{margin:0;font-size:0.85rem;color:var(--muted)}
+
+    /* nav as a responsive horizontal list + hamburger on small */
+    nav{
+      display:flex;align-items:center;gap:12px;
+    }
+    nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;align-items:center}
+    nav a{color:#111;text-decoration:none;font-weight:600;padding:8px 6px;border-radius:8px}
+    nav a:hover, nav a.active{color:var(--accent);text-decoration:underline}
+
+    /* Cart badge */
+    .cart{position:relative;display:inline-flex;align-items:center;gap:8px}
+    .cart img{height:30px;width:30px}
+    .cart-badge{
+      position:absolute;right:-6px;top:-6px;background:var(--accent);color:#fff;padding:2px 6px;border-radius:999px;font-size:0.75rem;font-weight:600;box-shadow:var(--shadow)
+    }
+
+    /* Mobile nav toggle */
+    .nav-toggle{display:none}
+    .nav-toggle-label{display:none}
+
+    /* Intro */
+    .intro{
+      text-align:center;padding:36px 16px;background:#fff;border-radius:16px;margin:-32px 0 24px;box-shadow:var(--shadow)
+    }
+    .intro h2{font-size:1.6rem;margin:0 0 8px}
+    .intro p{margin:0;color:var(--muted)}
+
+    /* Product grid */
+    .stationery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;margin:18px 0 36px}
+    .item-card{background:var(--card);padding:16px;border-radius:var(--radius);box-shadow:var(--shadow);text-align:center;display:flex;flex-direction:column;gap:12px;transition:transform .22s ease}
+    .item-card:hover{transform:translateY(-6px)}
+    .item-card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .item-meta{flex:1}
+    .item-card h3{margin:0;font-size:1.02rem}
+    .price{color:var(--accent);font-weight:700;margin:8px 0}
+    .actions{display:flex;gap:10px;justify-content:center}
+    .btn{border:0;padding:10px 14px;border-radius:999px;cursor:pointer;font-weight:600}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-ghost{background:transparent;border:1px solid #ddd}
+
+    /* Footer */
+    footer{padding:20px 0;text-align:center;color:#666;font-size:0.9rem}
+
+    /* Responsive tweaks */
+    @media (max-width: 820px){
+      .brand h1{font-size:1.3rem}
+      nav ul{display:none}
+      .nav-toggle{display:block}
+      .nav-toggle-label{display:inline-block;cursor:pointer;padding:8px;border-radius:8px;background:rgba(255,255,255,0.6)}
+
+      /* show nav when toggle checked */
+      .nav-toggle:checked ~ .mobile-nav{display:block}
+      .mobile-nav{display:none;background:transparent;margin-top:12px}
+      .mobile-nav ul{flex-direction:column;gap:10px}
+
+      .item-card img{height:140px}
+    }
+
+    @media (max-width:460px){
+      .item-card img{height:120px}
+      .intro{padding:22px}
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <div class="site brand-row">
+      <div class="brand">
+        <div>
+          <h1>Stationery Studio</h1>
+        </div>
+      </div>
+
+      <!-- Desktop nav + cart -->
+      <div style="display:flex;align-items:center;gap:12px">
+        <!-- simple accessible hamburger for small screens -->
+        <input class="nav-toggle" id="nav-toggle" type="checkbox">
+        <label class="nav-toggle-label" for="nav-toggle">☰</label>
+
+        <nav>
+          <ul>
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="stationary.html">Stationery</a></li>
+            <li><a href="art.html">Art &amp; Craft</a></li>
+            <li><a href="exam.html">Exam Supplies</a></li>
+            <li><a href="organizer.html">Organizers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="cart" aria-label="Shopping cart">
+          <img src="cart.png" alt="cart icon">
+          <span class="cart-badge" id="cart-count">0</span>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="site">
+    <section class="intro" role="region" aria-label="Introduction">
+      <h2>All About Stationery</h2>
+      <img src="https://i.pinimg.com/1200x/96/ef/d9/96efd91642dddf67586018e0eae05a27.jpg" alt="stationary" height="50%" width="70%"> 
+      <p>Explore our curated collection of notebooks, pens, planners, and cute study supplies.</p>
+   
+  </main>
+
+  <footer>
+    <div class="site">
+      <p>&copy; 2025 Stationery Studio. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
